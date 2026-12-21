@@ -1,0 +1,416 @@
+
+/* ==========================================
+   PROYECTO INTEGRADOR - SEMANA 4
+   Autor: Luis Henry Baldeón Ochoa
+   Asignatura: Desarrollo de Aplicaciones Web
+   ========================================== */
+
+/* VARIABLES CSS3 */
+
+:root {
+    --azul-oscuro: #0b1f36;
+    --azul-principal: #1565c0;
+    --celeste: #38bdf8;
+    --blanco: #ffffff;
+    --gris-claro: #f2f6fa;
+    --texto: #334155;
+}
+
+/* ESTILOS GENERALES */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: var(--blanco);
+    color: var(--texto);
+    line-height: 1.7;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+}
+
+a {
+    transition: all 0.3s ease;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+}
+
+.navbar {
+    background-color: var(--azul-oscuro);
+    padding: 18px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.navbar-brand i {
+    color: var(--celeste);
+}
+
+.navbar .nav-link {
+    color: #e2e8f0;
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+    color: var(--celeste);
+}
+
+/* SECCIÓN PRINCIPAL */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        #081827,
+        #123e69,
+        #1565c0
+    );
+
+    color: var(--blanco);
+    padding: 95px 0;
+    min-height: 550px;
+    display: flex;
+    align-items: center;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(56, 189, 248, 0.15);
+    color: #7dd3fc;
+    border: 1px solid #38bdf8;
+    border-radius: 30px;
+    padding: 7px 18px;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(2.6rem, 5vw, 3.8rem);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #7dd3fc;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.hero h3 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.hero p {
+    color: #dbeafe;
+    font-size: 1.1rem;
+}
+
+.imagen-principal {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 4px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* SECCIONES */
+
+.seccion {
+    padding: 80px 0;
+    scroll-margin-top: 85px;
+}
+
+.titulo-seccion {
+    color: var(--azul-oscuro);
+    font-size: 2.3rem;
+    margin-bottom: 15px;
+}
+
+.titulo-seccion::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background-color: var(--celeste);
+    margin: 15px auto;
+    border-radius: 5px;
+}
+
+.subtitulo {
+    color: #64748b;
+    font-size: 1.05rem;
+}
+
+.fondo-claro {
+    background-color: var(--gris-claro);
+}
+
+/* VIDEO EDUCATIVO */
+
+.video-educativo {
+    background-color: #eef4fb;
+    border-radius: 20px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.video-educativo iframe {
+    border: none;
+    border-radius: 14px;
+}
+
+/* TARJETAS DE SERVICIOS */
+
+.tarjeta-servicio {
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    text-align: center;
+    background-color: var(--blanco);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(21, 101, 192, 0.18);
+    border-color: var(--celeste);
+}
+
+.icono-servicio {
+    color: var(--azul-principal);
+    display: inline-block;
+    background-color: #eaf3ff;
+    font-size: 2.5rem;
+    padding: 12px 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-servicio h3 {
+    color: var(--azul-oscuro);
+    font-size: 1.25rem;
+}
+
+.tarjeta-servicio p {
+    color: #64748b;
+}
+
+/* BOTONES */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 11px 20px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--azul-principal);
+    border-color: var(--azul-principal);
+}
+
+.btn-primary:hover {
+    background-color: #0d47a1;
+    border-color: #0d47a1;
+    transform: translateY(-2px);
+}
+
+.hero .btn-primary {
+    background-color: #0d47a1;
+    border-color: #7dd3fc;
+    color: var(--blanco);
+}
+
+/* TECNOLOGÍAS */
+
+.tecnologias {
+    background-color: var(--azul-oscuro);
+    color: var(--blanco);
+}
+
+.tecnologias .titulo-seccion {
+    color: var(--blanco);
+}
+
+.icono-tecnologia {
+    color: var(--celeste);
+    font-size: 3.5rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.tecnologias h3 {
+    font-size: 1.2rem;
+}
+
+/* INFORMACIÓN DE CONTACTO */
+
+.contacto-info {
+    background: linear-gradient(145deg, #0b1f36, #184a79);
+    color: var(--blanco);
+    border-radius: 18px;
+    overflow-wrap: anywhere;
+}
+
+.contacto-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.contacto-info p i {
+    color: #7dd3fc;
+    margin-right: 7px;
+}
+
+.contacto-info a:not(.btn) {
+    color: #bae6fd;
+}
+
+/* FORMULARIO */
+
+.formulario-contacto {
+    background-color: var(--blanco);
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+}
+
+.form-control:focus {
+    border-color: var(--azul-principal);
+    box-shadow: 0 0 0 0.2rem rgba(21, 101, 192, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--azul-oscuro);
+}
+
+/* INFORMACIÓN COMPLEMENTARIA */
+
+.informacion-extra {
+    background-color: #eaf4ff;
+    border-left: 5px solid var(--azul-principal);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.informacion-extra i {
+    font-size: 2.5rem;
+    color: var(--azul-principal);
+}
+
+.informacion-extra h2 {
+    font-size: 1.5rem;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    background-color: #071524;
+    color: #dbeafe;
+}
+
+footer h3 {
+    color: var(--celeste);
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin-bottom: 6px;
+}
+
+/* DISEÑO RESPONSIVO PARA TABLETS */
+
+@media (max-width: 991px) {
+
+    .hero {
+        padding: 65px 0;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 12px 0;
+    }
+
+    .imagen-principal {
+        max-height: 350px;
+    }
+
+}
+
+/* DISEÑO RESPONSIVO PARA CELULARES */
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 50px 0;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .hero h2 {
+        font-size: 1.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero .btn {
+        width: 100%;
+        margin-right: 0 !important;
+    }
+
+    .seccion {
+        padding: 45px 0;
+    }
+
+    .titulo-seccion {
+        font-size: 1.8rem;
+    }
+
+    .imagen-principal {
+        max-height: 250px;
+        border-radius: 15px;
+    }
+
+    .icono-tecnologia {
+        font-size: 2.5rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+}
